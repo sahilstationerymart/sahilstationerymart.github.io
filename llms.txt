@@ -1,0 +1,19 @@
+# Sahil Stationery Mart
+
+> Local stationery and book shop in Sadar Bazar, Gurugram, Haryana, India.
+
+Address: near Sardar Jalebi Wala, Gurugram 122001.
+Phone and WhatsApp: +91 93132 67377.
+Listed hours: 10:00 AM–9:00 PM daily; confirm with shop.
+Catalogue is enquiry-only; suggested items are not verified stock. No live prices, payments or automatic order confirmation.
+
+- [Home](https://sahilstationerymart.com/)
+- [Catalogue](https://sahilstationerymart.com/catalogue/)
+- [School lists](https://sahilstationerymart.com/school-lists/)
+- [Bulk enquiries](https://sahilstationerymart.com/bulk-orders/)
+- [About](https://sahilstationerymart.com/about/)
+- [Visit us](https://sahilstationerymart.com/visit/)
+- [FAQs](https://sahilstationerymart.com/faq/)
+- [Suggested enquiry item data](https://sahilstationerymart.com/catalogue/enquiry-items.json)
+- [Shop-entered product data](https://sahilstationerymart.com/catalogue/products.json)
+- [Maps listing](https://maps.app.goo.gl/cFeHoZW6hhHUjv3h8)

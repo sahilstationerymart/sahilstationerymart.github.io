@@ -1,0 +1,357 @@
+{
+  "type": "suggested_item_types",
+  "inventoryVerified": false,
+  "currency": "INR",
+  "items": [
+    {
+      "id": "ENQ-001",
+      "category": "Books & textbooks",
+      "name": "School textbooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-002",
+      "category": "Books & textbooks",
+      "name": "Reference books",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-003",
+      "category": "Books & textbooks",
+      "name": "Competitive exam preparation books",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-004",
+      "category": "Books & textbooks",
+      "name": "Storybooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-005",
+      "category": "Books & textbooks",
+      "name": "Activity books",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-006",
+      "category": "Books & textbooks",
+      "name": "Dictionaries",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-007",
+      "category": "Books & textbooks",
+      "name": "Practice workbooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-008",
+      "category": "Books & textbooks",
+      "name": "General reading books",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-009",
+      "category": "Notebooks & paper",
+      "name": "Ruled notebooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-010",
+      "category": "Notebooks & paper",
+      "name": "Unruled notebooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-011",
+      "category": "Notebooks & paper",
+      "name": "Spiral notebooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-012",
+      "category": "Notebooks & paper",
+      "name": "Long registers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-013",
+      "category": "Notebooks & paper",
+      "name": "Practical notebooks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-014",
+      "category": "Notebooks & paper",
+      "name": "Journals",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-015",
+      "category": "Notebooks & paper",
+      "name": "Sketchpads",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-016",
+      "category": "Notebooks & paper",
+      "name": "A4 paper",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-017",
+      "category": "Notebooks & paper",
+      "name": "Envelopes",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-018",
+      "category": "Writing instruments",
+      "name": "Ballpoint pens",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-019",
+      "category": "Writing instruments",
+      "name": "Gel pens",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-020",
+      "category": "Writing instruments",
+      "name": "Fountain pens",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-021",
+      "category": "Writing instruments",
+      "name": "Pen refills",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-022",
+      "category": "Writing instruments",
+      "name": "Pencils",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-023",
+      "category": "Writing instruments",
+      "name": "Mechanical pencils",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-024",
+      "category": "Writing instruments",
+      "name": "Erasers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-025",
+      "category": "Writing instruments",
+      "name": "Sharpeners",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-026",
+      "category": "Writing instruments",
+      "name": "Highlighters",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-027",
+      "category": "Writing instruments",
+      "name": "Markers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-028",
+      "category": "School essentials",
+      "name": "Geometry boxes",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-029",
+      "category": "School essentials",
+      "name": "Rulers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-030",
+      "category": "School essentials",
+      "name": "Compasses",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-031",
+      "category": "School essentials",
+      "name": "Protractors",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-032",
+      "category": "School essentials",
+      "name": "School labels",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-033",
+      "category": "School essentials",
+      "name": "Book covers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-034",
+      "category": "School essentials",
+      "name": "Pencil cases",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-035",
+      "category": "School essentials",
+      "name": "Exam writing pads",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-036",
+      "category": "Art & craft",
+      "name": "Colour pencils",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-037",
+      "category": "Art & craft",
+      "name": "Wax crayons",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-038",
+      "category": "Art & craft",
+      "name": "Oil pastels",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-039",
+      "category": "Art & craft",
+      "name": "Watercolours",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-040",
+      "category": "Art & craft",
+      "name": "Poster colours",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-041",
+      "category": "Art & craft",
+      "name": "Paintbrushes",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-042",
+      "category": "Art & craft",
+      "name": "Brush pens",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-043",
+      "category": "Art & craft",
+      "name": "Craft sheets",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-044",
+      "category": "Art & craft",
+      "name": "Glue sticks",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-045",
+      "category": "Office supplies",
+      "name": "Files",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-046",
+      "category": "Office supplies",
+      "name": "Folders",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-047",
+      "category": "Office supplies",
+      "name": "Staplers",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-048",
+      "category": "Office supplies",
+      "name": "Staple pins",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-049",
+      "category": "Office supplies",
+      "name": "Paper clips",
+      "availability": "contact_shop",
+      "priceInr": null
+    },
+    {
+      "id": "ENQ-050",
+      "category": "Office supplies",
+      "name": "Desk organizers",
+      "availability": "contact_shop",
+      "priceInr": null
+    }
+  ]
+}

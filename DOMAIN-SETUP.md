@@ -26,3 +26,6 @@ DNS can take some time to propagate. Then return to GitHub Pages, verify the dom
 - `robots.txt` and `sitemap.xml` are included for search engines.
 - Canonical and social preview URLs now use `https://sahilstationerymart.com/`.
 - The site remains a static website; GitHub Pages hosting does not require a paid hosting plan.
+
+## Expanded site update
+See `CATALOGUE-GUIDE.md` for the new catalogue, inventory editing and hosting-policy warning. Keep the working DNS and SSL configuration unchanged until a deliberate hosting migration is ready.

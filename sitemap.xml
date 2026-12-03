@@ -1,8 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://sahilstationerymart.com/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://sahilstationerymart.com/</loc></url>
+  <url><loc>https://sahilstationerymart.com/about/</loc></url>
+  <url><loc>https://sahilstationerymart.com/bulk-orders/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/art/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/books/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/office/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/paper/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/school/</loc></url>
+  <url><loc>https://sahilstationerymart.com/catalogue/writing/</loc></url>
+  <url><loc>https://sahilstationerymart.com/faq/</loc></url>
+  <url><loc>https://sahilstationerymart.com/privacy/</loc></url>
+  <url><loc>https://sahilstationerymart.com/school-lists/</loc></url>
+  <url><loc>https://sahilstationerymart.com/visit/</loc></url>
 </urlset>
