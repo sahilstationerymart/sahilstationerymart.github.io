@@ -1,0 +1,825 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sahil Stationery Mart — Best Quality Stationery &amp; Books in Gurugram</title>
+  <meta name="description" content="Sahil Stationery Mart in Sadar Bazar, Gurugram. Books, notebooks, school & office stationery, and paper objects inspired by school and everyday creativity. Open daily 10 AM – 9 PM." />
+  <link rel="icon" href="ssm/images/ssm%20logo.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+
+  <!-- Local Business SEO Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BookStore",
+    "name": "Sahil Stationery Mart",
+    "url": "https://sahilstationerymart.github.io/",
+    "telephone": "+91-9313267377",
+    "email": "sahilstationerymart@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Sadar Bazar, Near Sardar Jalebi Wala",
+      "addressLocality": "Gurugram",
+      "addressRegion": "Haryana",
+      "postalCode": "122001",
+      "addressCountry": "IN"
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "10:00",
+      "closes": "21:00"
+    }
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --surface: #FFFFFF;
+      --ink: #1F2421;
+      --muted: #5C645E;
+      --accent: #2C4A3E;
+      --accent-hover: #1E352C;
+      --warm: #C86D51;
+      --warm-hover: #B25B40;
+      --border: #E6E1D6;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', Georgia, serif;
+      line-height: 1.2;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0.85rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .brand img {
+      height: 44px;
+      width: 44px;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 1.65rem;
+      align-items: center;
+    }
+
+    nav a {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    nav a:hover { color: var(--ink); }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.45rem 0.7rem;
+      font-size: 1.2rem;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.78rem 1.45rem;
+      border-radius: 8px;
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: all 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF !important;
+    }
+
+    .btn-primary:hover { background: var(--accent-hover); }
+
+    .btn-outline {
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      background: transparent;
+    }
+
+    .btn-outline:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    /* Hero */
+    .hero {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 4.5rem 1.5rem 3.5rem;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--warm);
+      margin-bottom: 0.9rem;
+      display: block;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.4rem, 4.8vw, 3.6rem);
+      margin-bottom: 1.1rem;
+    }
+
+    .hero p {
+      font-size: 1.06rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+      max-width: 520px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-meta {
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.25rem;
+    }
+
+    .hero-meta span::before {
+      content: "• ";
+      color: var(--warm);
+      font-weight: 700;
+    }
+
+    .hero-media {
+      position: relative;
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #ECE7DC;
+      box-shadow: 0 18px 40px rgba(31, 36, 33, 0.08);
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Sections */
+    section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 4rem 1.5rem;
+    }
+
+    .section-header {
+      margin-bottom: 2.25rem;
+      max-width: 640px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.2vw, 2.3rem);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-header p { color: var(--muted); }
+
+    /* Story / About Us */
+    .story-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--warm);
+      border-radius: var(--radius);
+      padding: 2.5rem;
+      display: grid;
+      grid-template-columns: 0.35fr 0.65fr;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .story-box h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.1rem);
+      color: var(--accent);
+    }
+
+    .story-box p {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-style: italic;
+      font-size: 1.18rem;
+      line-height: 1.75;
+      color: var(--ink);
+    }
+
+    /* Categories Grid */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
+      gap: 1.4rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(31, 36, 33, 0.06);
+    }
+
+    .card-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--warm);
+      margin-bottom: 0.5rem;
+      display: inline-block;
+    }
+
+    .card h3 {
+      font-size: 1.28rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: var(--muted);
+    }
+
+    /* Store Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.25rem;
+    }
+
+    .gallery-item {
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 3;
+      cursor: zoom-in;
+      background: #ECE7DC;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .gallery-item:hover img { transform: scale(1.04); }
+
+    /* Special Orders Banner */
+    .banner {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 3.25rem 2.5rem;
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .banner h2 {
+      font-size: clamp(1.7rem, 3vw, 2.1rem);
+      margin-bottom: 0.75rem;
+    }
+
+    .banner p { color: #DCE5E0; margin-bottom: 1.25rem; }
+
+    .banner-alt {
+      font-size: 0.9rem;
+      color: #DCE5E0;
+    }
+
+    .banner-alt a {
+      text-decoration: underline;
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+
+    .order-form {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .order-form input,
+    .order-form textarea {
+      width: 100%;
+      padding: 0.8rem 1rem;
+      border-radius: 8px;
+      border: none;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--ink);
+    }
+
+    .order-form button {
+      background: var(--warm);
+      color: #FFFFFF;
+      font-weight: 700;
+    }
+
+    .order-form button:hover { background: var(--warm-hover); }
+
+    #form-status {
+      font-size: 0.88rem;
+      color: #DCE5E0;
+      min-height: 1.2rem;
+    }
+
+    /* Visit Us */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 1.75rem;
+      align-items: stretch;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .info-row.full { grid-column: 1 / -1; }
+
+    .info-row strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--warm);
+      margin-bottom: 0.3rem;
+    }
+
+    .info-row p, .info-row a {
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+
+    .info-row a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    .map-card {
+      background: #ECE7DC;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 1rem;
+    }
+
+    .map-card h3 { font-size: 1.55rem; color: var(--accent); }
+    .map-card p { color: var(--muted); }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(18, 22, 20, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 1.5rem;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lightbox img {
+      max-width: 92vw;
+      max-height: 86vh;
+      border-radius: 10px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 1.25rem;
+      right: 1.5rem;
+      background: rgba(255, 255, 255, 0.14);
+      color: #FFFFFF;
+      border: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      cursor: pointer;
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.25rem 1.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 1.25rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a:hover { color: var(--ink); }
+
+    /* Mobile */
+    @media (max-width: 860px) {
+      .hero, .story-box, .banner, .visit-grid, .gallery-grid, .info-box {
+        grid-template-columns: 1fr;
+      }
+
+      .hero { padding-top: 2.75rem; }
+      .story-box, .banner { padding: 2rem 1.5rem; }
+
+      .menu-toggle { display: inline-block; }
+
+      nav {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: var(--bg);
+        border-bottom: 1px solid var(--border);
+        display: none;
+      }
+
+      nav.open { display: block; }
+
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.25rem 1.5rem;
+        gap: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <img src="ssm/images/ssm%20logo.png" alt="Sahil Stationery Mart logo" onerror="this.style.display='none'" />
+        <span>Sahil Stationery Mart</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+
+      <nav id="mainNav">
+        <ul>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#collections">Collections</a></li>
+          <li><a href="#gallery">Store Photos</a></li>
+          <li><a href="#special-orders">Orders</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+          <li>
+            <a href="https://maps.app.goo.gl/7DTH6iUUZyUVXa4HA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Get Directions
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="eyebrow">Best Quality Stationery &bull; Sadar Bazar, Gurugram</span>
+        <h1>Sahil Stationery Mart</h1>
+        <p>
+          Your neighborhood destination for books, school and office essentials, fine paper, and everyday writing tools—stocked with care in the heart of Sadar Bazar.
+        </p>
+        <div class="hero-actions">
+          <a href="tel:+919313267377" class="btn btn-primary">Call Now: +91-9313267377</a>
+          <a href="https://maps.app.goo.gl/7DTH6iUUZyUVXa4HA" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            Open in Google Maps
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span>Open All 7 Days: 10:00 AM – 9:00 PM</span>
+          <span>Near Sardar Jalebi Wala</span>
+        </div>
+      </div>
+
+      <div class="hero-media">
+        <img src="ssm/images/1.jpg" alt="Inside Sahil Stationery Mart in Sadar Bazar, Gurugram" />
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <div class="story-box">
+        <div>
+          <span class="eyebrow">About Us</span>
+          <h2>Inspired by school, paper &amp; nostalgia.</h2>
+        </div>
+        <p>
+          “A showcase for the things we have enjoyed since school. A long-term obsession with stationery has culminated in a constantly evolving store. Paper and office objects which are inspired by homework, the post office and school. We want to spark a distant memory, make you smile or look at the most mundane in a new, and fonder, light.”
+        </p>
+      </div>
+    </section>
+
+    <section id="collections" class="reveal">
+      <div class="section-header">
+        <h2>What You’ll Find Inside</h2>
+        <p>From daily homework essentials to thoughtfully chosen books and office objects.</p>
+      </div>
+
+      <div class="grid-4">
+        <div class="card">
+          <span class="card-tag">01 / Reading</span>
+          <h3>Books &amp; Textbooks</h3>
+          <p>School textbooks, reference guides, competitive exam prep, storybooks, and everyday reading.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">02 / Paper</span>
+          <h3>Notebooks &amp; Registers</h3>
+          <p>Ruled registers, spiral notebooks, sketchpads, journals, envelopes, and specialty paper.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">03 / Writing</span>
+          <h3>Pens &amp; Office Objects</h3>
+          <p>Fountain, gel, and ballpoint pens, highlighters, files, folders, stamps, and desk organizers.</p>
+        </div>
+        <div class="card">
+          <span class="card-tag">04 / Creative</span>
+          <h3>Art, Craft &amp; School</h3>
+          <p>Colors, brush pens, geometry boxes, craft sheets, project supplies, and thoughtful gifting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="reveal">
+      <div class="section-header">
+        <h2>Inside the Store</h2>
+        <p>Click any photo to view it full size.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img src="ssm/images/unnamed.jpg" alt="Sahil Stationery Mart storefront" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="ssm/images/1.jpg" alt="Sahil Stationery Mart shelves and aisles" loading="lazy" />
+        </div>
+        <div class="gallery-item">
+          <img src="ssm/images/2.jpg" alt="Stationery and books collection at Sahil Stationery Mart" loading="lazy" />
+        </div>
+      </div>
+    </section>
+
+    <section id="special-orders" class="reveal">
+      <div class="banner">
+        <div>
+          <h2>Looking for a specific book or bulk stationery?</h2>
+          <p>
+            Send us your book title, school booklist, or office supply requirement. Message us directly on WhatsApp and we’ll check availability for you.
+          </p>
+          <div class="banner-alt">
+            Prefer email? Write to <a href="mailto:sahilstationerymart@gmail.com">sahilstationerymart@gmail.com</a>
+          </div>
+        </div>
+
+        <form class="order-form" id="inquiryForm">
+          <input type="text" id="customerName" placeholder="Your Name" required />
+          <input type="text" id="customerPhone" placeholder="Your Phone Number" required />
+          <textarea id="orderDetails" rows="3" placeholder="Book title, school list, or stationery items needed..." required></textarea>
+          <button type="submit" class="btn">Send Request on WhatsApp</button>
+          <div id="form-status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section id="visit" class="reveal">
+      <div class="section-header">
+        <h2>Visit Sahil Stationery Mart</h2>
+        <p>Drop in any day of the week—we’re open Monday through Sunday.</p>
+      </div>
+
+      <div class="visit-grid">
+        <div class="info-box">
+          <div class="info-row full">
+            <strong>Address</strong>
+            <p>Sadar Bazar, Near Sardar Jalebi Wala, Sadar Bazar, Gurugram, Haryana 122001, India</p>
+          </div>
+          <div class="info-row">
+            <strong>Business Hours</strong>
+            <p>Monday – Sunday<br />10:00 AM – 9:00 PM</p>
+          </div>
+          <div class="info-row">
+            <strong>Phone &amp; WhatsApp</strong>
+            <p><a href="tel:+919313267377">+91-9313267377</a></p>
+          </div>
+          <div class="info-row full">
+            <strong>Email</strong>
+            <p><a href="mailto:sahilstationerymart@gmail.com">sahilstationerymart@gmail.com</a></p>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <h3>Find Us in Sadar Bazar</h3>
+          <p>Located near Sardar Jalebi Wala. Open Google Maps for live turn-by-turn directions and store reviews.</p>
+          <a href="https://maps.app.goo.gl/7DTH6iUUZyUVXa4HA" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Open Store Location &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <p>&copy; <span id="year"></span> Sahil Stationery Mart. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="tel:+919313267377">Call</a>
+        <a href="https://wa.me/919313267377" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        <a href="mailto:sahilstationerymart@gmail.com">Email</a>
+        <a href="https://maps.app.goo.gl/7DTH6iUUZyUVXa4HA" target="_blank" rel="noopener noreferrer">Directions</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">&times;</button>
+    <img src="" alt="Expanded store view" id="lightboxImg" />
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = '919313267377';
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu
+    const menuToggle = document.getElementById('menuToggle');
+    const mainNav = document.getElementById('mainNav');
+    menuToggle.addEventListener('click', () => mainNav.classList.toggle('open'));
+    mainNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => mainNav.classList.remove('open'));
+    });
+
+    // Scroll Reveal
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // Lightbox Gallery
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const closeLightbox = () => {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    };
+
+    document.querySelectorAll('.gallery-item img').forEach(img => {
+      img.addEventListener('click', () => {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    document.getElementById('lightboxClose').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // WhatsApp Order Form
+    document.getElementById('inquiryForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('customerName').value.trim();
+      const phone = document.getElementById('customerPhone').value.trim();
+      const details = document.getElementById('orderDetails').value.trim();
+      const status = document.getElementById('form-status');
+
+      const message = `Hi Sahil Stationery Mart!%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ARequest: ${encodeURIComponent(details)}`;
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${message}`, '_blank', 'noopener');
+      status.textContent = 'Opening WhatsApp with your request...';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
