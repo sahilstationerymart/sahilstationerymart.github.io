@@ -3,9 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF8F5" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://sahilstationerymart.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Sahil Stationery Mart" />
+  <meta property="og:title" content="Sahil Stationery Mart | Stationery & Books in Gurugram" />
+  <meta property="og:description" content="Visit Sahil Stationery Mart in Sadar Bazar, Gurugram for books, notebooks, school and office stationery." />
+  <meta property="og:url" content="https://sahilstationerymart.com/" />
+  <meta property="og:image" content="https://sahilstationerymart.com/images/1.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sahil Stationery Mart | Gurugram" />
+  <meta name="twitter:description" content="Books, notebooks, school and office stationery in Sadar Bazar, Gurugram." />
   <title>Sahil Stationery Mart — Best Quality Stationery &amp; Books in Gurugram</title>
   <meta name="description" content="Sahil Stationery Mart in Sadar Bazar, Gurugram. Books, notebooks, school & office stationery, and paper objects inspired by school and everyday creativity. Open daily 10 AM – 9 PM." />
-  <link rel="icon" href="ssm/images/ssm%20logo.png" type="image/png" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
@@ -14,9 +26,9 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "BookStore",
+    "@type": "Store",
     "name": "Sahil Stationery Mart",
-    "url": "https://sahilstationerymart.github.io/",
+    "url": "https://sahilstationerymart.com/",
     "telephone": "+91-9313267377",
     "email": "sahilstationerymart@gmail.com",
     "address": {
@@ -534,6 +546,16 @@
 
     .footer-links a:hover { color: var(--ink); }
 
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .reveal { opacity: 1; transform: none; }
+    }
+
     /* Mobile */
     @media (max-width: 860px) {
       .hero, .story-box, .banner, .visit-grid, .gallery-grid, .info-box {
@@ -571,11 +593,11 @@
   <header>
     <div class="nav-container">
       <a href="#" class="brand">
-        <img src="ssm/images/ssm%20logo.png" alt="Sahil Stationery Mart logo" onerror="this.style.display='none'" />
+        <img src="images/logo.png" alt="Sahil Stationery Mart logo" onerror="this.style.display='none'" />
         <span>Sahil Stationery Mart</span>
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">&#9776;</button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-controls="mainNav" aria-expanded="false">&#9776;</button>
 
       <nav id="mainNav">
         <ul>
@@ -615,7 +637,7 @@
       </div>
 
       <div class="hero-media">
-        <img src="ssm/images/1.jpg" alt="Inside Sahil Stationery Mart in Sadar Bazar, Gurugram" />
+        <img src="images/1.jpg" alt="Inside Sahil Stationery Mart in Sadar Bazar, Gurugram" />
       </div>
     </section>
 
@@ -669,13 +691,13 @@
 
       <div class="gallery-grid">
         <div class="gallery-item">
-          <img src="ssm/images/unnamed.jpg" alt="Sahil Stationery Mart storefront" loading="lazy" />
+          <img src="images/unnamed.jpg" alt="Sahil Stationery Mart storefront" loading="lazy" />
         </div>
         <div class="gallery-item">
-          <img src="ssm/images/1.jpg" alt="Sahil Stationery Mart shelves and aisles" loading="lazy" />
+          <img src="images/1.jpg" alt="Sahil Stationery Mart shelves and aisles" loading="lazy" />
         </div>
         <div class="gallery-item">
-          <img src="ssm/images/2.jpg" alt="Stationery and books collection at Sahil Stationery Mart" loading="lazy" />
+          <img src="images/2.jpg" alt="Stationery and books collection at Sahil Stationery Mart" loading="lazy" />
         </div>
       </div>
     </section>
@@ -765,9 +787,17 @@
     // Mobile Menu
     const menuToggle = document.getElementById('menuToggle');
     const mainNav = document.getElementById('mainNav');
-    menuToggle.addEventListener('click', () => mainNav.classList.toggle('open'));
+    menuToggle.addEventListener('click', () => {
+      const isOpen = mainNav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation' : 'Open navigation');
+    });
     mainNav.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => mainNav.classList.remove('open'));
+      link.addEventListener('click', () => {
+        mainNav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded', 'false');
+        menuToggle.setAttribute('aria-label', 'Open navigation');
+      });
     });
 
     // Scroll Reveal
