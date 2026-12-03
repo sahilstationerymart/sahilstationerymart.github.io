@@ -17,3 +17,5 @@ Catalogue is enquiry-only; suggested items are not verified stock. No live price
 - [Suggested enquiry item data](https://sahilstationerymart.com/catalogue/enquiry-items.json)
 - [Shop-entered product data](https://sahilstationerymart.com/catalogue/products.json)
 - [Maps listing](https://maps.app.goo.gl/cFeHoZW6hhHUjv3h8)
+- [Customer feedback](https://sahilstationerymart.com/reviews/)
+- [Google review form](https://g.page/r/CRqxhudkQiOqEBM/review)
